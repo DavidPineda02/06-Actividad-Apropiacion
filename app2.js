@@ -1,9 +1,8 @@
-const computador=
-{
-    "Marca" : "Del",
+const computador = {
+    "Marca": "Del",
     "Procesador": "intel core-i7",
     "Ram": 32,
-    "Tarjeta" : "Evidia RTX 4070 T-i"
+    "Tarjeta": "Evidia RTX 4070 T-i"
 }
 console.log(computador.Marca);
 console.log(computador.Procesador);
